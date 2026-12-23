@@ -1,0 +1,29 @@
+---
+---
+
+@article{joshi2026sheldon,
+  abbr        = {arXiv},
+  bibtex_show = {true},
+  title       = {SHELDON: Reasoning through Dual Search over Hypothesis and Observation Spaces},
+  author      = {Joshi*, Harshit and Shethia*, Priyank and Lam, Monica S.},
+  journal     = {arXiv preprint arXiv:2610.18025},
+  year        = {2026},
+  month       = {oct},
+  arxiv       = {2610.18025},
+  note        = {* Equal contribution},
+  abstract    = {Test-time scaling has enabled LLMs to solve increasingly complex reasoning, discovery, and optimization tasks. However, existing approaches often gather observations while seeking evidence for current hypotheses, then generate new hypotheses conditioned on those hypotheses and their associated evidence. This couples observation discovery to existing hypotheses, favoring local refinements over exploration of unknown hypotheses regions. Inspired by the hypothetico-deductive method (Hempel, 1945) and dual-space models of scientific discovery (Klahr & Dunbar, 1988), we introduce SHELDON, a scientific reasoning harness that separately represents and jointly explores hypothesis and observation spaces. By actively seeking new observations along with new hypotheses, SHELDON can discover observations that its current hypotheses do not explain. These unexplained observations expose gaps in its understanding, motivate new investigations, and guide the generation of hypotheses beyond refinements of existing ones. Across diagnosis, abstract reasoning, and optimization benchmarks, SHELDON outperforms evaluated baselines by up to 26.7 points. Additional analysis shows that SHELDON generates up to 4.5x more novel solutions.},
+  selected    = {true}
+}
+
+@inproceedings{joshi2026sliders,
+  abbr        = {NeurIPS},
+  bibtex_show = {true},
+  title       = {SLIDERS: Evidence Synthesis with Autonomous Database Reconciliation for Systematic Reviews},
+  author      = {Joshi, Harshit and Shethia, Priyank and Dao, Jadelynn and Lam, Monica S.},
+  booktitle   = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year        = {2026},
+  arxiv       = {2604.22294},
+  website     = {https://sliders.genie.stanford.edu/},
+  abstract    = {Systematic reviews requires comprehensive evidence synthesis from large document corpora to answer targeted research questions and are foundational in finance, social sciences, and other technical fields. Manual construction of evidence tables is labor-intensive, and recent LLM-based assistants relying on embedding or keyword search often fail to meet the coverage standards of systematic reviews. We introduce SLIDERS, a novel LLM-based methodology for automatically assembling evidence tables tailored to research questions for systematic reviews. SLIDERS extracts full-text excerpts that serve as direct evidence or as provenance for structured data. Core to SLIDERS is an autonomous evidence reconciliation coding agent that iteratively writes SQL to analyze and reconcile extracted evidence, bringing together information fragmented across documents, resolving inconsistencies and removing duplicates across records. We evaluate SLIDERS on BrowseComp+, achieving 90% accuracy, and show that it outperforms all baselines on additional benchmarks within the LLM's context window. To assess scalability, we introduce two new evidence-synthesis benchmarks, WikiCeleb100 (3.9M tokens) and FinQ100 (36M tokens), which include follow-up questions beyond the original research query. Although SLIDERS synthesizes evidence knowing only the original question, it answers 78.9% and 55.2% of all questions correctly on WikiCeleb100 and FinQ100, respectively},
+  selected    = {true}
+}
